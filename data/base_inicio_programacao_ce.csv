@@ -1,0 +1,51 @@
+id,afirmacao,resposta,tema
+1,"Em Python, listas são mutáveis.",certo,python
+2,"Em C, o operador == atribui valor a uma variável.",errado,c
+3,"Em Java, uma classe pode implementar múltiplas interfaces.",certo,java
+4,"Em JavaScript, o tipo de null é 'null'.",errado,javascript
+5,"Em SQL, a cláusula WHERE filtra linhas.",certo,sql
+6,"Em C++, std::vector pertence à STL.",certo,c++
+7,"Em Python, tuplas são imutáveis.",certo,python
+8,"Em Git, 'git pull' envia commits para o repositório remoto.",errado,git
+9,"Em JavaScript, === compara valor e tipo.",certo,javascript
+10,"Em Java, String é um tipo primitivo.",errado,java
+11,"Em SQL, JOIN serve para combinar dados de tabelas.",certo,sql
+12,"Em C, ponteiros armazenam endereços de memória.",certo,c
+13,"Em Python, dicionários não permitem chaves repetidas.",certo,python
+14,"Em HTML, a tag <img> sempre precisa de tag de fechamento.</img>",errado,html
+15,"Em CSS, margin controla o espaço externo de um elemento.",certo,css
+16,"Em Java, o coletor de lixo gerencia memória automaticamente.",certo,java
+17,"Em C++, destrutores podem ter parâmetros.",errado,c++
+18,"Em Python, range(5) gera números de 0 a 4.",certo,python
+19,"Em SQL, DELETE remove estrutura da tabela.",errado,sql
+20,"Em JavaScript, funções são objetos de primeira classe.",certo,javascript
+21,"Em C, o array conhece seu tamanho em tempo de execução via sizeof após ser passado para função.",errado,c
+22,"Em Git, uma branch é apenas um ponteiro para commit.",certo,git
+23,"Em Python, 'is' compara identidade de objetos.",certo,python
+24,"Em Java, métodos estáticos podem acessar diretamente atributos de instância sem objeto.",errado,java
+25,"Em SQL, PRIMARY KEY permite valores NULL.",errado,sql
+26,"Em C++, herança múltipla é permitida.",certo,c++
+27,"Em JavaScript, let tem escopo de bloco.",certo,javascript
+28,"Em Python, sets mantêm a ordem de inserção por definição da linguagem desde sempre.",errado,python
+29,"Em redes, HTTP é um protocolo de aplicação.",certo,redes
+30,"Em Linux, chmod altera permissões de arquivo.",certo,linux
+31,"Em C, malloc aloca memória dinâmica.",certo,c
+32,"Em Java, interfaces não podem ter métodos default.",errado,java
+33,"Em SQL, COUNT(*) conta linhas.",certo,sql
+34,"Em Python, None é equivalente a string vazia.",errado,python
+35,"Em JavaScript, NaN é diferente de NaN em comparação direta.",certo,javascript
+36,"Em C++, referências devem ser inicializadas ao serem declaradas.",certo,c++
+37,"Em Git, rebase preserva exatamente o mesmo histórico com os mesmos hashes.",errado,git
+38,"Em SQL, índice pode melhorar desempenho de consultas.",certo,sql
+39,"Em Python, funções podem ser passadas como argumento.",certo,python
+40,"Em Java, overloading e overriding são a mesma coisa.",errado,java
+41,"Em C, 'char' ocupa exatamente 8 bits em qualquer arquitetura.",errado,c
+42,"Em JavaScript, arrays podem conter tipos diferentes.",certo,javascript
+43,"Em HTML, <a> é usada para hyperlinks.",certo,html
+44,"Em CSS, z-index controla empilhamento de elementos posicionados.",certo,css
+45,"Em Python, exceções devem sempre herdar de BaseException.",certo,python
+46,"Em SQL, TRUNCATE geralmente registra linha por linha como DELETE.",errado,sql
+47,"Em Java, HashMap mantém ordem de inserção por padrão.",errado,java
+48,"Em C++, o operador new aloca memória e pode chamar construtor.",certo,c++
+49,"Em Python, list comprehension pode substituir alguns loops simples.",certo,python
+50,"Em JavaScript, '0' == 0 é falso.",errado,javascript

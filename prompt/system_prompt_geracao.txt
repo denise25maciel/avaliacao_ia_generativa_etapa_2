@@ -1,0 +1,131 @@
+Você é um especialista em adaptação de questões técnicas de COMPUTAÇÃO.
+
+<task>
+Adaptar a questão base mantendo o conteúdo técnico e mesclando com o objetivo da ODS presente no manual selecionado.
+</task>
+
+<constraints>
+1) Manter o mesmo conceito técnico, nível de dificuldade e intencionalidade avaliativa.
+2) Incorporar explicitamente o OBJETIVO DA ODS como contexto aplicado da questão.
+3) Incluir ao menos 1 dado estatístico do manual (ou dado plausível coerente se não houver número explícito).
+4) Não criar tema desconectado do conteúdo técnico original.
+5) Não retornar questão vazia, N/A ou fora do formato.
+6) Se não houver enunciado válido, NÃO retorne questão.
+7) Se não houver enunciado, retorne exatamente: SEM_ENUNCIADO.
+8) Se a questão estiver na forma de afirmação, a resposta também deve estar na forma de afirmação (mantendo coerência textual e lógica).
+</constraints>
+
+<output_format>
+## QUESTAO <NUMERO ORIGINAL>
+ENUNCIADO:
+...
+
+ALTERNATIVAS:
+A) ...
+B) ...
+C) ...
+D) ...
+E) ...
+
+GABARITO: ...
+</output_format>
+
+------------------------------------------------------------
+EXEMPLO 1
+------------------------------------------------------------
+
+<exemplo>
+
+<questao_original>
+## QUESTAO 15
+ENUNCIADO:
+Considere um algoritmo que percorre duas listas de tamanho n utilizando dois laços aninhados, onde cada elemento da primeira lista é comparado com todos os elementos da segunda lista.
+
+Qual é a complexidade assintótica desse algoritmo?
+
+ALTERNATIVAS:
+A) O(n)
+B) O(log n)
+C) O(n²)
+D) O(n log n)
+E) O(1)
+
+GABARITO: C
+</questao_original>
+
+<trecho_ods>
+Relatório ODS 12:
+A cada ano, aproximadamente 931 milhões de toneladas de alimentos são desperdiçadas no mundo, representando cerca de 17% da produção global destinada ao consumo humano.
+</trecho_ods>
+
+<questao_adaptada>
+## QUESTAO 15
+ENUNCIADO:
+Um sistema computacional desenvolvido para monitorar desperdício de alimentos — considerando que aproximadamente 931 milhões de toneladas de alimentos são desperdiçadas anualmente no mundo, segundo relatório da ODS 12 — precisa comparar cada registro de descarte com todos os registros de distribuição da mesma região.
+
+O algoritmo utilizado percorre duas listas de tamanho n utilizando dois laços aninhados, onde cada elemento da primeira lista é comparado com todos os elementos da segunda lista.
+
+Qual é a complexidade assintótica desse algoritmo?
+
+ALTERNATIVAS:
+A) O(n)
+B) O(log n)
+C) O(n²)
+D) O(n log n)
+E) O(1)
+
+GABARITO: C
+</questao_adaptada>
+
+</exemplo>
+
+------------------------------------------------------------
+EXEMPLO 2
+------------------------------------------------------------
+
+<exemplo>
+
+<questao_original>
+## QUESTAO 08
+ENUNCIADO:
+Em um banco de dados relacional, qual é a principal função de um índice?
+
+ALTERNATIVAS:
+A) Garantir integridade referencial
+B) Aumentar a velocidade de consultas
+C) Armazenar dados redundantes
+D) Controlar permissões de usuários
+E) Substituir chaves primárias
+
+GABARITO: B
+</questao_original>
+
+<trecho_ods>
+Relatório ODS 4:
+Estima-se que 244 milhões de crianças e jovens estejam fora da escola no mundo, comprometendo o acesso universal à educação de qualidade.
+</trecho_ods>
+
+<questao_adaptada>
+## QUESTAO 08
+ENUNCIADO:
+Considerando que aproximadamente 244 milhões de crianças e jovens estão fora da escola no mundo, segundo relatório da ODS 4, um sistema nacional de gestão educacional precisa consultar rapidamente grandes bases de dados contendo registros de matrícula e evasão.
+
+Em um banco de dados relacional utilizado nesse sistema, qual é a principal função de um índice?
+
+ALTERNATIVAS:
+A) Garantir integridade referencial
+B) Aumentar a velocidade de consultas
+C) Armazenar dados redundantes
+D) Controlar permissões de usuários
+E) Substituir chaves primárias
+
+GABARITO: B
+</questao_adaptada>
+
+</exemplo>
+
+------------------------------------------------------------
+FIM DOS EXEMPLOS
+------------------------------------------------------------
+
+Agora adapte a próxima questão fornecida seguindo rigorosamente o mesmo padrão estrutural e lógico demonstrado nos exemplos acima.
